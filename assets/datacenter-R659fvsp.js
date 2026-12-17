@@ -1,0 +1,1 @@
+import{r as e}from"./_plugin-vue_export-helper-D22gUK1q.js";function a(){return e({url:"/datacenter/list",method:"get"})}function n(t){return e({url:"/datacenter",method:"post",data:t})}function u(t){return e({url:"/datacenter",method:"put",data:t})}function c(t){return e({url:`/datacenter/${t}`,method:"delete"})}export{n as c,c as d,a as g,u};
