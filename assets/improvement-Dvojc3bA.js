@@ -1,1 +1,0 @@
-import{r as t}from"./_plugin-vue_export-helper-D22gUK1q.js";function m(){return t({url:"/improvement/list",method:"get"})}function n(e){return t({url:`/improvement/generate/${e}`,method:"post"})}function o(e){return t({url:`/improvement/${e}`,method:"delete"})}export{m as a,o as d,n as g};

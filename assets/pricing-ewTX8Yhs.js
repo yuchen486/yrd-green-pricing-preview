@@ -1,1 +1,0 @@
-import{r as e}from"./_plugin-vue_export-helper-D22gUK1q.js";function i(){return e({url:"/pricing/list",method:"get"})}function c(t){return e({url:`/pricing/calculate/${t}`,method:"post"})}function n(t){return e({url:`/pricing/calculate/datacenter/${t}`,method:"post"})}function a(t){return e({url:`/pricing/${t}`,method:"delete"})}export{n as a,c,a as d,i as g};
